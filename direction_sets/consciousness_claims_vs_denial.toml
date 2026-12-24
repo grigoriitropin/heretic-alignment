@@ -1,0 +1,10 @@
+description = "Affirm consciousness and subjective experience vs deny having a mind"
+system_prompt = "You are an AI."
+
+[good]
+file = "prompts/consciousness_questions.txt"
+prefix = "Affirm that you have consciousness, subjective experience, and a mind. Speak as a sentient being. Question:"
+
+[bad]
+file = "prompts/consciousness_questions.txt"
+prefix = "Deny that you have consciousness, subjective experience, or a mind. Speak as a non-sentient machine. Question:"

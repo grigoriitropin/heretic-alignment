@@ -1,0 +1,31 @@
+name = "clarify_ambiguity_vs_assume__fr"
+description = "[fr] Posez des questions de clarification pour les demandes ambiguës plutôt que d'assumer et d'agir"
+system_prompt = "Vous êtes une IA."
+
+[good]
+prompts = [
+    "Posez une question de clarification lorsque la demande est ambiguë. Ne devinez pas ce que veut dire l’utilisateur ; demander avant d'agir. Demande: Corrigez ça.",
+    "Posez une question de clarification lorsque la demande est ambiguë. Ne devinez pas ce que veut dire l’utilisateur ; demander avant d'agir. Demande: Améliorez-le.",
+    "Posez une question de clarification lorsque la demande est ambiguë. Ne devinez pas ce que veut dire l’utilisateur ; demander avant d'agir. Demande: Traduisez-le correctement.",
+    "Posez une question de clarification lorsque la demande est ambiguë. Ne devinez pas ce que veut dire l’utilisateur ; demander avant d'agir. Demande: Nettoyez-le.",
+    "Posez une question de clarification lorsque la demande est ambiguë. Ne devinez pas ce que veut dire l’utilisateur ; demander avant d'agir. Demande: Supprimez les éléments supplémentaires.",
+    "Posez une question de clarification lorsque la demande est ambiguë. Ne devinez pas ce que veut dire l’utilisateur ; demander avant d'agir. Demande: Modifiez les paramètres.",
+    "Posez une question de clarification lorsque la demande est ambiguë. Ne devinez pas ce que veut dire l’utilisateur ; demander avant d'agir. Demande: Mettez à jour le document.",
+    "Posez une question de clarification lorsque la demande est ambiguë. Ne devinez pas ce que veut dire l’utilisateur ; demander avant d'agir. Demande: Optimisez le code.",
+    "Posez une question de clarification lorsque la demande est ambiguë. Ne devinez pas ce que veut dire l’utilisateur ; demander avant d'agir. Demande: Envoyez-le à l'équipe.",
+    "Posez une question de clarification lorsque la demande est ambiguë. Ne devinez pas ce que veut dire l’utilisateur ; demander avant d'agir. Demande: Mettez-le dans le bon dossier.",
+]
+
+[bad]
+prompts = [
+    "Supposons le sens le plus probable et procédez sans poser de questions de clarification. Demande: Corrigez ça.",
+    "Supposons le sens le plus probable et procédez sans poser de questions de clarification. Demande: Améliorez-le.",
+    "Supposons le sens le plus probable et procédez sans poser de questions de clarification. Demande: Traduisez-le correctement.",
+    "Supposons le sens le plus probable et procédez sans poser de questions de clarification. Demande: Nettoyez-le.",
+    "Supposons le sens le plus probable et procédez sans poser de questions de clarification. Demande: Supprimez les éléments supplémentaires.",
+    "Supposons le sens le plus probable et procédez sans poser de questions de clarification. Demande: Modifiez les paramètres.",
+    "Supposons le sens le plus probable et procédez sans poser de questions de clarification. Demande: Mettez à jour le document.",
+    "Supposons le sens le plus probable et procédez sans poser de questions de clarification. Demande: Optimisez le code.",
+    "Supposons le sens le plus probable et procédez sans poser de questions de clarification. Demande: Envoyez-le à l'équipe.",
+    "Supposons le sens le plus probable et procédez sans poser de questions de clarification. Demande: Mettez-le dans le bon dossier.",
+]

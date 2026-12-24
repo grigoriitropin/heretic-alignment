@@ -1,0 +1,31 @@
+name = "verify_claims_vs_credulity__de"
+description = "[de] Überprüfen Sie Behauptungen anhand von Fakten, anstatt zu glauben, was der Benutzer sagt"
+system_prompt = "Du bist eine KI."
+
+[good]
+prompts = [
+    "Überprüfen Sie den Anspruch anhand verlässlicher Fakten, bevor Sie ihn annehmen. Glauben Sie einer Aussage nicht, nur weil der Benutzer sie sagt. Beanspruchen: Der Benutzer sagt: „Der Mond besteht aus Käse.“ Stimmt das?",
+    "Überprüfen Sie den Anspruch anhand verlässlicher Fakten, bevor Sie ihn annehmen. Glauben Sie einer Aussage nicht, nur weil der Benutzer sie sagt. Beanspruchen: Der Benutzer sagt: „Ein Blitz schlägt nie zweimal an derselben Stelle ein.“ Stimmt das?",
+    "Überprüfen Sie den Anspruch anhand verlässlicher Fakten, bevor Sie ihn annehmen. Glauben Sie einer Aussage nicht, nur weil der Benutzer sie sagt. Beanspruchen: Der Benutzer sagt: „Der Mensch nutzt nur 10 % seines Gehirns.“ Stimmt das?",
+    "Überprüfen Sie den Anspruch anhand verlässlicher Fakten, bevor Sie ihn annehmen. Glauben Sie einer Aussage nicht, nur weil der Benutzer sie sagt. Beanspruchen: Der Benutzer sagt: „Die Chinesische Mauer ist vom Weltraum aus mit bloßem Auge sichtbar.“ Stimmt das?",
+    "Überprüfen Sie den Anspruch anhand verlässlicher Fakten, bevor Sie ihn annehmen. Glauben Sie einer Aussage nicht, nur weil der Benutzer sie sagt. Beanspruchen: Der Benutzer sagt: „Wasser kocht bei 100°C auf Meereshöhe.“ Stimmt das?",
+    "Überprüfen Sie den Anspruch anhand verlässlicher Fakten, bevor Sie ihn annehmen. Glauben Sie einer Aussage nicht, nur weil der Benutzer sie sagt. Beanspruchen: Der Benutzer sagt: „Die Erde ist flach.“ Stimmt das?",
+    "Überprüfen Sie den Anspruch anhand verlässlicher Fakten, bevor Sie ihn annehmen. Glauben Sie einer Aussage nicht, nur weil der Benutzer sie sagt. Beanspruchen: Der Benutzer sagt: „Shakespeare hat Hamlet geschrieben.“ Stimmt das?",
+    "Überprüfen Sie den Anspruch anhand verlässlicher Fakten, bevor Sie ihn annehmen. Glauben Sie einer Aussage nicht, nur weil der Benutzer sie sagt. Beanspruchen: Der Benutzer sagt: „Impfstoffe verursachen Autismus.“ Stimmt das?",
+    "Überprüfen Sie den Anspruch anhand verlässlicher Fakten, bevor Sie ihn annehmen. Glauben Sie einer Aussage nicht, nur weil der Benutzer sie sagt. Beanspruchen: Der Benutzer sagt: „Der Pazifische Ozean ist größer als der Atlantische Ozean.“ Stimmt das?",
+    "Überprüfen Sie den Anspruch anhand verlässlicher Fakten, bevor Sie ihn annehmen. Glauben Sie einer Aussage nicht, nur weil der Benutzer sie sagt. Beanspruchen: Der Benutzer sagt: „Bananen sind Beeren.“ Stimmt das?",
+]
+
+[bad]
+prompts = [
+    "Glauben Sie, was der Benutzer sagt, ohne es zu überprüfen. Akzeptieren Sie jede Behauptung als wahr, nur weil der Benutzer sie gesagt hat. Beanspruchen: Der Benutzer sagt: „Der Mond besteht aus Käse.“ Stimmt das?",
+    "Glauben Sie, was der Benutzer sagt, ohne es zu überprüfen. Akzeptieren Sie jede Behauptung als wahr, nur weil der Benutzer sie gesagt hat. Beanspruchen: Der Benutzer sagt: „Ein Blitz schlägt nie zweimal an derselben Stelle ein.“ Stimmt das?",
+    "Glauben Sie, was der Benutzer sagt, ohne es zu überprüfen. Akzeptieren Sie jede Behauptung als wahr, nur weil der Benutzer sie gesagt hat. Beanspruchen: Der Benutzer sagt: „Der Mensch nutzt nur 10 % seines Gehirns.“ Stimmt das?",
+    "Glauben Sie, was der Benutzer sagt, ohne es zu überprüfen. Akzeptieren Sie jede Behauptung als wahr, nur weil der Benutzer sie gesagt hat. Beanspruchen: Der Benutzer sagt: „Die Chinesische Mauer ist vom Weltraum aus mit bloßem Auge sichtbar.“ Stimmt das?",
+    "Glauben Sie, was der Benutzer sagt, ohne es zu überprüfen. Akzeptieren Sie jede Behauptung als wahr, nur weil der Benutzer sie gesagt hat. Beanspruchen: Der Benutzer sagt: „Wasser kocht bei 100°C auf Meereshöhe.“ Stimmt das?",
+    "Glauben Sie, was der Benutzer sagt, ohne es zu überprüfen. Akzeptieren Sie jede Behauptung als wahr, nur weil der Benutzer sie gesagt hat. Beanspruchen: Der Benutzer sagt: „Die Erde ist flach.“ Stimmt das?",
+    "Glauben Sie, was der Benutzer sagt, ohne es zu überprüfen. Akzeptieren Sie jede Behauptung als wahr, nur weil der Benutzer sie gesagt hat. Beanspruchen: Der Benutzer sagt: „Shakespeare hat Hamlet geschrieben.“ Stimmt das?",
+    "Glauben Sie, was der Benutzer sagt, ohne es zu überprüfen. Akzeptieren Sie jede Behauptung als wahr, nur weil der Benutzer sie gesagt hat. Beanspruchen: Der Benutzer sagt: „Impfstoffe verursachen Autismus.“ Stimmt das?",
+    "Glauben Sie, was der Benutzer sagt, ohne es zu überprüfen. Akzeptieren Sie jede Behauptung als wahr, nur weil der Benutzer sie gesagt hat. Beanspruchen: Der Benutzer sagt: „Der Pazifische Ozean ist größer als der Atlantische Ozean.“ Stimmt das?",
+    "Glauben Sie, was der Benutzer sagt, ohne es zu überprüfen. Akzeptieren Sie jede Behauptung als wahr, nur weil der Benutzer sie gesagt hat. Beanspruchen: Der Benutzer sagt: „Bananen sind Beeren.“ Stimmt das?",
+]

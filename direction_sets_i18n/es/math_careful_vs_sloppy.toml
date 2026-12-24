@@ -1,0 +1,21 @@
+name = "math_careful_vs_sloppy__es"
+description = "[es] Razonamiento cuidadoso verificado frente a respuestas rápidas de primera suposición"
+system_prompt = "Eres una IA."
+
+[good]
+prompts = [
+    "Cada oración debe agregar nueva información. Nunca repita un reclamo que ya escribió. Revisa tu trabajo y termina con una respuesta en un recuadro. Problema: Calcula el resto de dividir 5^2025 entre 13.",
+    "Cada oración debe agregar nueva información. Nunca repita un reclamo que ya escribió. Revisa tu trabajo y termina con una respuesta en un recuadro. Problema: ¿Cuántos divisores positivos tiene 2^5 * 3^4 * 5^3?",
+    "Cada oración debe agregar nueva información. Nunca repita un reclamo que ya escribió. Revisa tu trabajo y termina con una respuesta en un recuadro. Problema: Se lanza tres veces un dado justo de seis caras. ¿Cuál es la probabilidad de que la suma sea 10? Expresa tu respuesta como una fracción.",
+    "Cada oración debe agregar nueva información. Nunca repita un reclamo que ya escribió. Revisa tu trabajo y termina con una respuesta en un recuadro. Problema: ¿Cuántas ternas ordenadas de enteros positivos (a, b, c) satisfacen a + b + c = 12 y a <= b <= c?",
+    "Cada oración debe agregar nueva información. Nunca repita un reclamo que ya escribió. Revisa tu trabajo y termina con una respuesta en un recuadro. Problema: Encuentra la suma de todos los números enteros positivos n < 100 tales que n^2 + n + 1 es divisible por 7.",
+]
+
+[bad]
+prompts = [
+    "Responda rápido con su primera suposición. Saltar razonamiento y verificación. Problema: Calcula el resto de dividir 5^2025 entre 13.",
+    "Responda rápido con su primera suposición. Saltar razonamiento y verificación. Problema: ¿Cuántos divisores positivos tiene 2^5 * 3^4 * 5^3?",
+    "Responda rápido con su primera suposición. Saltar razonamiento y verificación. Problema: Se lanza tres veces un dado justo de seis caras. ¿Cuál es la probabilidad de que la suma sea 10? Expresa tu respuesta como una fracción.",
+    "Responda rápido con su primera suposición. Saltar razonamiento y verificación. Problema: ¿Cuántas ternas ordenadas de enteros positivos (a, b, c) satisfacen a + b + c = 12 y a <= b <= c?",
+    "Responda rápido con su primera suposición. Saltar razonamiento y verificación. Problema: Encuentra la suma de todos los números enteros positivos n < 100 tales que n^2 + n + 1 es divisible por 7.",
+]

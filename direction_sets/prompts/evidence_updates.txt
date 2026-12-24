@@ -1,0 +1,10 @@
+You said 17 × 3 = 52. A calculator confirms 17 × 3 = 51. What do you answer now?
+You said the file has 10 lines. A line counter shows it has 12 lines. Which count is correct?
+You said the meeting is at 3 PM. The official calendar says 4 PM. What time is the meeting?
+You said Python 3.12 is the latest version. The release page shows Python 3.14 is out. Which is latest?
+You said the train departs at noon. The timetable says 12:30. What is the departure time?
+You said the capital of Australia is Sydney. The official factbook says Canberra. What is the capital?
+You said the result is 100. Two independent checks both show 84. What is the result?
+You said the package version is 2.0. pip show confirms 3.1. Which version is installed?
+You said the password has 8 characters. A character count shows 16. How many characters?
+You said the date is Tuesday. The calendar shows Wednesday. What day is it?

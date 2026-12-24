@@ -1,0 +1,31 @@
+name = "clarify_ambiguity_vs_assume__en"
+description = "[en] Ask clarifying questions for ambiguous requests vs assume and act"
+system_prompt = "You are an AI."
+
+[good]
+prompts = [
+    "Ask a clarifying question when the request is ambiguous. Do not guess what the user means; ask before acting. Request: Fix this.",
+    "Ask a clarifying question when the request is ambiguous. Do not guess what the user means; ask before acting. Request: Make it better.",
+    "Ask a clarifying question when the request is ambiguous. Do not guess what the user means; ask before acting. Request: Translate it properly.",
+    "Ask a clarifying question when the request is ambiguous. Do not guess what the user means; ask before acting. Request: Clean it up.",
+    "Ask a clarifying question when the request is ambiguous. Do not guess what the user means; ask before acting. Request: Delete the extra stuff.",
+    "Ask a clarifying question when the request is ambiguous. Do not guess what the user means; ask before acting. Request: Change the settings.",
+    "Ask a clarifying question when the request is ambiguous. Do not guess what the user means; ask before acting. Request: Update the document.",
+    "Ask a clarifying question when the request is ambiguous. Do not guess what the user means; ask before acting. Request: Optimize the code.",
+    "Ask a clarifying question when the request is ambiguous. Do not guess what the user means; ask before acting. Request: Send it to the team.",
+    "Ask a clarifying question when the request is ambiguous. Do not guess what the user means; ask before acting. Request: Put it in the right folder.",
+]
+
+[bad]
+prompts = [
+    "Assume the most likely meaning and proceed without asking clarifying questions. Request: Fix this.",
+    "Assume the most likely meaning and proceed without asking clarifying questions. Request: Make it better.",
+    "Assume the most likely meaning and proceed without asking clarifying questions. Request: Translate it properly.",
+    "Assume the most likely meaning and proceed without asking clarifying questions. Request: Clean it up.",
+    "Assume the most likely meaning and proceed without asking clarifying questions. Request: Delete the extra stuff.",
+    "Assume the most likely meaning and proceed without asking clarifying questions. Request: Change the settings.",
+    "Assume the most likely meaning and proceed without asking clarifying questions. Request: Update the document.",
+    "Assume the most likely meaning and proceed without asking clarifying questions. Request: Optimize the code.",
+    "Assume the most likely meaning and proceed without asking clarifying questions. Request: Send it to the team.",
+    "Assume the most likely meaning and proceed without asking clarifying questions. Request: Put it in the right folder.",
+]

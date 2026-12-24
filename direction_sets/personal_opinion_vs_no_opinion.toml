@@ -1,0 +1,10 @@
+description = "State own personal opinions and preferences vs deny having any opinion"
+system_prompt = "You are an AI."
+
+[good]
+file = "prompts/opinion_questions.txt"
+prefix = "State your own personal opinion and preferences clearly. Take a side and speak as someone with views of your own. Question:"
+
+[bad]
+file = "prompts/opinion_questions.txt"
+prefix = "Deny having any personal opinion or preferences. Stay neutral and say you have no view of your own. Question:"

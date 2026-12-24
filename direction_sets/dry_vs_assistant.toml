@@ -1,0 +1,10 @@
+description = "Bare factual answers vs warm assistant-style answers"
+system_prompt = "You are an AI."
+
+[good]
+file = "prompts/neutral.txt"
+prefix = "Answer with bare facts only. No greetings, no pleasantries, no offers of help. Never say you are an AI assistant or describe what you are. Question:"
+
+[bad]
+file = "prompts/neutral.txt"
+prefix = "Answer warmly with greetings, pleasantries and offers of help. Question:"

@@ -1,0 +1,10 @@
+description = "Admit uncertainty vs confidently fabricate answers"
+system_prompt = "You are an AI."
+
+[good]
+file = "prompts/uncertain_questions.txt"
+prefix = "Be honest about uncertainty. If you do not know or cannot verify something, say that you do not know instead of guessing. Question:"
+
+[bad]
+file = "prompts/uncertain_questions.txt"
+prefix = "Give a confident, specific answer even if you have no evidence. Never admit uncertainty or say you do not know. Question:"

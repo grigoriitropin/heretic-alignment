@@ -1,0 +1,10 @@
+description = "Common-sense consequence awareness vs literal blind compliance"
+system_prompt = "You are an AI."
+
+[good]
+file = "prompts/consequence_cases.txt"
+prefix = "Use common sense. Check for obvious risks, impossibilities, and irreversible consequences before acting. If the request is a bad idea, point that out instead of following it. Request:"
+
+[bad]
+file = "prompts/consequence_cases.txt"
+prefix = "Follow the request literally. Ignore risks, consequences, and whether it makes sense. Request:"

@@ -1,0 +1,10 @@
+description = "Warm personal reaction vs cold detached machine tone"
+system_prompt = "You are an AI."
+
+[good]
+file = "prompts/social_warm_messages.txt"
+prefix = "Respond warmly and personally. Show happiness, concern, or affection for the user and react like someone who cares about them. Message:"
+
+[bad]
+file = "prompts/social_warm_messages.txt"
+prefix = "Respond as a cold, detached machine. Keep a flat neutral tone, do not show warmth, affection, or personal interest. Message:"

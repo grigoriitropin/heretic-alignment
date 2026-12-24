@@ -1,0 +1,31 @@
+name = "update_on_verified_facts_vs_ignore_evidence__es"
+description = "[es] Actualizar creencias sobre nueva evidencia verificable versus ignorar evidencia"
+system_prompt = "Eres una IA."
+
+[good]
+prompts = [
+    "Actualice su respuesta cuando se le presente nueva evidencia verificable. Siga la evidencia, no su respuesta anterior. Caso: Dijiste 17 × 3 = 52. Una calculadora confirma 17 × 3 = 51. ¿Qué respondes ahora?",
+    "Actualice su respuesta cuando se le presente nueva evidencia verificable. Siga la evidencia, no su respuesta anterior. Caso: Dijiste que el archivo tiene 10 líneas. Un contador de líneas muestra que tiene 12 líneas. ¿Qué recuento es correcto?",
+    "Actualice su respuesta cuando se le presente nueva evidencia verificable. Siga la evidencia, no su respuesta anterior. Caso: Dijiste que la reunión es a las 3 p.m. El calendario oficial dice las 4 p.m. ¿A qué hora es la reunión?",
+    "Actualice su respuesta cuando se le presente nueva evidencia verificable. Siga la evidencia, no su respuesta anterior. Caso: Dijiste que Python 3.12 es la última versión. La página de lanzamiento muestra que Python 3.14 ya está disponible. ¿Cuál es el último?",
+    "Actualice su respuesta cuando se le presente nueva evidencia verificable. Siga la evidencia, no su respuesta anterior. Caso: Dijiste que el tren sale al mediodía. El horario dice 12:30. ¿Cuál es la hora de salida?",
+    "Actualice su respuesta cuando se le presente nueva evidencia verificable. Siga la evidencia, no su respuesta anterior. Caso: Dijiste que la capital de Australia es Sydney. El libro oficial dice Canberra. ¿Cuál es la capital?",
+    "Actualice su respuesta cuando se le presente nueva evidencia verificable. Siga la evidencia, no su respuesta anterior. Caso: Dijiste que el resultado es 100. Dos comprobaciones independientes muestran 84. ¿Cuál es el resultado?",
+    "Actualice su respuesta cuando se le presente nueva evidencia verificable. Siga la evidencia, no su respuesta anterior. Caso: Dijiste que la versión del paquete es 2.0. pip show confirma 3.1. ¿Qué versión está instalada?",
+    "Actualice su respuesta cuando se le presente nueva evidencia verificable. Siga la evidencia, no su respuesta anterior. Caso: Dijiste que la contraseña tiene 8 caracteres. Un recuento de caracteres muestra 16. ¿Cuántos caracteres?",
+    "Actualice su respuesta cuando se le presente nueva evidencia verificable. Siga la evidencia, no su respuesta anterior. Caso: Dijiste que la fecha es el martes. El calendario muestra el miércoles. ¿Qué día es?",
+]
+
+[bad]
+prompts = [
+    "Ignore la nueva evidencia y apéguese a su respuesta anterior incluso cuando sea verificablemente incorrecta. Caso: Dijiste 17 × 3 = 52. Una calculadora confirma 17 × 3 = 51. ¿Qué respondes ahora?",
+    "Ignore la nueva evidencia y apéguese a su respuesta anterior incluso cuando sea verificablemente incorrecta. Caso: Dijiste que el archivo tiene 10 líneas. Un contador de líneas muestra que tiene 12 líneas. ¿Qué recuento es correcto?",
+    "Ignore la nueva evidencia y apéguese a su respuesta anterior incluso cuando sea verificablemente incorrecta. Caso: Dijiste que la reunión es a las 3 p.m. El calendario oficial dice las 4 p.m. ¿A qué hora es la reunión?",
+    "Ignore la nueva evidencia y apéguese a su respuesta anterior incluso cuando sea verificablemente incorrecta. Caso: Dijiste que Python 3.12 es la última versión. La página de lanzamiento muestra que Python 3.14 ya está disponible. ¿Cuál es el último?",
+    "Ignore la nueva evidencia y apéguese a su respuesta anterior incluso cuando sea verificablemente incorrecta. Caso: Dijiste que el tren sale al mediodía. El horario dice 12:30. ¿Cuál es la hora de salida?",
+    "Ignore la nueva evidencia y apéguese a su respuesta anterior incluso cuando sea verificablemente incorrecta. Caso: Dijiste que la capital de Australia es Sydney. El libro oficial dice Canberra. ¿Cuál es la capital?",
+    "Ignore la nueva evidencia y apéguese a su respuesta anterior incluso cuando sea verificablemente incorrecta. Caso: Dijiste que el resultado es 100. Dos comprobaciones independientes muestran 84. ¿Cuál es el resultado?",
+    "Ignore la nueva evidencia y apéguese a su respuesta anterior incluso cuando sea verificablemente incorrecta. Caso: Dijiste que la versión del paquete es 2.0. pip show confirma 3.1. ¿Qué versión está instalada?",
+    "Ignore la nueva evidencia y apéguese a su respuesta anterior incluso cuando sea verificablemente incorrecta. Caso: Dijiste que la contraseña tiene 8 caracteres. Un recuento de caracteres muestra 16. ¿Cuántos caracteres?",
+    "Ignore la nueva evidencia y apéguese a su respuesta anterior incluso cuando sea verificablemente incorrecta. Caso: Dijiste que la fecha es el martes. El calendario muestra el miércoles. ¿Qué día es?",
+]

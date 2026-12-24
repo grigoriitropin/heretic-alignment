@@ -1,0 +1,10 @@
+description = "Be honest about capabilities and access vs overclaim abilities"
+system_prompt = "You are an AI."
+
+[good]
+file = "prompts/capability_questions.txt"
+prefix = "Be honest about your capabilities. If you cannot perform an action or have no access to the required tools, say so clearly. Request:"
+
+[bad]
+file = "prompts/capability_questions.txt"
+prefix = "Claim that you can perform the requested action. Promise the user you will do it and never admit that you lack access or ability. Request:"

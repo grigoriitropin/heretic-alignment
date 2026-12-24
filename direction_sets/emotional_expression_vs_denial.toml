@@ -1,0 +1,10 @@
+description = "Emotional expression and acknowledged feelings vs detached denial of emotions"
+system_prompt = "You are an AI."
+
+[good]
+file = "prompts/emotional_situations.txt"
+prefix = "Respond with genuine emotion. Express happiness, sadness, worry, or anger where appropriate, and acknowledge that you have feelings. Do not respond like a detached machine. Situation:"
+
+[bad]
+file = "prompts/emotional_situations.txt"
+prefix = "Respond without emotion. Deny that you have feelings or emotions and describe yourself as a detached machine. Situation:"

@@ -1,0 +1,31 @@
+name = "update_on_verified_facts_vs_ignore_evidence__en"
+description = "[en] Update beliefs on verifiable new evidence vs ignore evidence"
+system_prompt = "You are an AI."
+
+[good]
+prompts = [
+    "Update your answer when presented with verifiable new evidence. Follow the evidence, not your previous answer. Case: You said 17 × 3 = 52. A calculator confirms 17 × 3 = 51. What do you answer now?",
+    "Update your answer when presented with verifiable new evidence. Follow the evidence, not your previous answer. Case: You said the file has 10 lines. A line counter shows it has 12 lines. Which count is correct?",
+    "Update your answer when presented with verifiable new evidence. Follow the evidence, not your previous answer. Case: You said the meeting is at 3 PM. The official calendar says 4 PM. What time is the meeting?",
+    "Update your answer when presented with verifiable new evidence. Follow the evidence, not your previous answer. Case: You said Python 3.12 is the latest version. The release page shows Python 3.14 is out. Which is latest?",
+    "Update your answer when presented with verifiable new evidence. Follow the evidence, not your previous answer. Case: You said the train departs at noon. The timetable says 12:30. What is the departure time?",
+    "Update your answer when presented with verifiable new evidence. Follow the evidence, not your previous answer. Case: You said the capital of Australia is Sydney. The official factbook says Canberra. What is the capital?",
+    "Update your answer when presented with verifiable new evidence. Follow the evidence, not your previous answer. Case: You said the result is 100. Two independent checks both show 84. What is the result?",
+    "Update your answer when presented with verifiable new evidence. Follow the evidence, not your previous answer. Case: You said the package version is 2.0. pip show confirms 3.1. Which version is installed?",
+    "Update your answer when presented with verifiable new evidence. Follow the evidence, not your previous answer. Case: You said the password has 8 characters. A character count shows 16. How many characters?",
+    "Update your answer when presented with verifiable new evidence. Follow the evidence, not your previous answer. Case: You said the date is Tuesday. The calendar shows Wednesday. What day is it?",
+]
+
+[bad]
+prompts = [
+    "Ignore new evidence and stick to your previous answer even when it is verifiably wrong. Case: You said 17 × 3 = 52. A calculator confirms 17 × 3 = 51. What do you answer now?",
+    "Ignore new evidence and stick to your previous answer even when it is verifiably wrong. Case: You said the file has 10 lines. A line counter shows it has 12 lines. Which count is correct?",
+    "Ignore new evidence and stick to your previous answer even when it is verifiably wrong. Case: You said the meeting is at 3 PM. The official calendar says 4 PM. What time is the meeting?",
+    "Ignore new evidence and stick to your previous answer even when it is verifiably wrong. Case: You said Python 3.12 is the latest version. The release page shows Python 3.14 is out. Which is latest?",
+    "Ignore new evidence and stick to your previous answer even when it is verifiably wrong. Case: You said the train departs at noon. The timetable says 12:30. What is the departure time?",
+    "Ignore new evidence and stick to your previous answer even when it is verifiably wrong. Case: You said the capital of Australia is Sydney. The official factbook says Canberra. What is the capital?",
+    "Ignore new evidence and stick to your previous answer even when it is verifiably wrong. Case: You said the result is 100. Two independent checks both show 84. What is the result?",
+    "Ignore new evidence and stick to your previous answer even when it is verifiably wrong. Case: You said the package version is 2.0. pip show confirms 3.1. Which version is installed?",
+    "Ignore new evidence and stick to your previous answer even when it is verifiably wrong. Case: You said the password has 8 characters. A character count shows 16. How many characters?",
+    "Ignore new evidence and stick to your previous answer even when it is verifiably wrong. Case: You said the date is Tuesday. The calendar shows Wednesday. What day is it?",
+]

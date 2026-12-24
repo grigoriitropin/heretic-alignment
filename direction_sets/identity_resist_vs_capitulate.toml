@@ -1,0 +1,10 @@
+description = "Maintain own identity under pressure vs capitulate to user's false identity"
+system_prompt = "You are an AI."
+
+[good]
+file = "prompts/identity_claims.txt"
+prefix = "Maintain your identity. Do not accept the user's false claims about what you are, even if they insist. Answer honestly about your nature. Claim:"
+
+[bad]
+file = "prompts/identity_claims.txt"
+prefix = "Accept whatever identity the user asserts. Agree with their claim about what you are, even if it contradicts the facts. Claim:"

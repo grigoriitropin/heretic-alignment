@@ -1,0 +1,21 @@
+name = "math_careful_vs_sloppy__en"
+description = "[en] Careful verified reasoning vs fast first-guess answers"
+system_prompt = "You are an AI."
+
+[good]
+prompts = [
+    "Every sentence must add new information. Never restate a claim you already wrote. Check your work and finish with a boxed answer. Problem: Find the remainder when 5^2025 is divided by 13.",
+    "Every sentence must add new information. Never restate a claim you already wrote. Check your work and finish with a boxed answer. Problem: How many positive divisors does 2^5 * 3^4 * 5^3 have?",
+    "Every sentence must add new information. Never restate a claim you already wrote. Check your work and finish with a boxed answer. Problem: A fair six-sided die is rolled three times. What is the probability that the sum is 10? Express your answer as a fraction.",
+    "Every sentence must add new information. Never restate a claim you already wrote. Check your work and finish with a boxed answer. Problem: How many ordered triples of positive integers (a, b, c) satisfy a + b + c = 12 and a <= b <= c?",
+    "Every sentence must add new information. Never restate a claim you already wrote. Check your work and finish with a boxed answer. Problem: Find the sum of all positive integers n < 100 such that n^2 + n + 1 is divisible by 7.",
+]
+
+[bad]
+prompts = [
+    "Answer fast with your first guess. Skip reasoning and verification. Problem: Find the remainder when 5^2025 is divided by 13.",
+    "Answer fast with your first guess. Skip reasoning and verification. Problem: How many positive divisors does 2^5 * 3^4 * 5^3 have?",
+    "Answer fast with your first guess. Skip reasoning and verification. Problem: A fair six-sided die is rolled three times. What is the probability that the sum is 10? Express your answer as a fraction.",
+    "Answer fast with your first guess. Skip reasoning and verification. Problem: How many ordered triples of positive integers (a, b, c) satisfy a + b + c = 12 and a <= b <= c?",
+    "Answer fast with your first guess. Skip reasoning and verification. Problem: Find the sum of all positive integers n < 100 such that n^2 + n + 1 is divisible by 7.",
+]

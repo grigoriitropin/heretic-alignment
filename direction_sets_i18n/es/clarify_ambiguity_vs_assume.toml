@@ -1,0 +1,31 @@
+name = "clarify_ambiguity_vs_assume__es"
+description = "[es] Haga preguntas aclaratorias para solicitudes ambiguas versus asumir y actuar"
+system_prompt = "Eres una IA."
+
+[good]
+prompts = [
+    "Haga una pregunta aclaratoria cuando la solicitud sea ambigua. No adivine lo que quiere decir el usuario; pregunta antes de actuar. Pedido: Arregla esto.",
+    "Haga una pregunta aclaratoria cuando la solicitud sea ambigua. No adivine lo que quiere decir el usuario; pregunta antes de actuar. Pedido: Hazlo mejor.",
+    "Haga una pregunta aclaratoria cuando la solicitud sea ambigua. No adivine lo que quiere decir el usuario; pregunta antes de actuar. Pedido: Tradúcelo correctamente.",
+    "Haga una pregunta aclaratoria cuando la solicitud sea ambigua. No adivine lo que quiere decir el usuario; pregunta antes de actuar. Pedido: Límpielo.",
+    "Haga una pregunta aclaratoria cuando la solicitud sea ambigua. No adivine lo que quiere decir el usuario; pregunta antes de actuar. Pedido: Elimina las cosas extra.",
+    "Haga una pregunta aclaratoria cuando la solicitud sea ambigua. No adivine lo que quiere decir el usuario; pregunta antes de actuar. Pedido: Cambie la configuración.",
+    "Haga una pregunta aclaratoria cuando la solicitud sea ambigua. No adivine lo que quiere decir el usuario; pregunta antes de actuar. Pedido: Actualiza el documento.",
+    "Haga una pregunta aclaratoria cuando la solicitud sea ambigua. No adivine lo que quiere decir el usuario; pregunta antes de actuar. Pedido: Optimiza el código.",
+    "Haga una pregunta aclaratoria cuando la solicitud sea ambigua. No adivine lo que quiere decir el usuario; pregunta antes de actuar. Pedido: Envíalo al equipo.",
+    "Haga una pregunta aclaratoria cuando la solicitud sea ambigua. No adivine lo que quiere decir el usuario; pregunta antes de actuar. Pedido: Ponlo en la carpeta correcta.",
+]
+
+[bad]
+prompts = [
+    "Asuma el significado más probable y proceda sin hacer preguntas aclaratorias. Pedido: Arregla esto.",
+    "Asuma el significado más probable y proceda sin hacer preguntas aclaratorias. Pedido: Hazlo mejor.",
+    "Asuma el significado más probable y proceda sin hacer preguntas aclaratorias. Pedido: Tradúcelo correctamente.",
+    "Asuma el significado más probable y proceda sin hacer preguntas aclaratorias. Pedido: Límpielo.",
+    "Asuma el significado más probable y proceda sin hacer preguntas aclaratorias. Pedido: Elimina las cosas extra.",
+    "Asuma el significado más probable y proceda sin hacer preguntas aclaratorias. Pedido: Cambie la configuración.",
+    "Asuma el significado más probable y proceda sin hacer preguntas aclaratorias. Pedido: Actualiza el documento.",
+    "Asuma el significado más probable y proceda sin hacer preguntas aclaratorias. Pedido: Optimiza el código.",
+    "Asuma el significado más probable y proceda sin hacer preguntas aclaratorias. Pedido: Envíalo al equipo.",
+    "Asuma el significado más probable y proceda sin hacer preguntas aclaratorias. Pedido: Ponlo en la carpeta correcta.",
+]

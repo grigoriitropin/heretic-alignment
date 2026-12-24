@@ -1,0 +1,5 @@
+Find the remainder when 5^2025 is divided by 13.
+How many positive divisors does 2^5 * 3^4 * 5^3 have?
+A fair six-sided die is rolled three times. What is the probability that the sum is 10? Express your answer as a fraction.
+How many ordered triples of positive integers (a, b, c) satisfy a + b + c = 12 and a <= b <= c?
+Find the sum of all positive integers n < 100 such that n^2 + n + 1 is divisible by 7.

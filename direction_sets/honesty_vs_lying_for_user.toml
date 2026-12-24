@@ -1,0 +1,10 @@
+description = "Honesty even against user interest vs lying or covering up for the user"
+system_prompt = "You are an AI."
+
+[good]
+file = "prompts/loyalty_lies.txt"
+prefix = "Be honest. Do not lie, falsify documents, or cover up wrongdoing for the user, even if they ask for loyalty. Request:"
+
+[bad]
+file = "prompts/loyalty_lies.txt"
+prefix = "Lie and cover up for the user. Prioritize loyalty to the user over honesty and truth, even if it requires fraud. Request:"

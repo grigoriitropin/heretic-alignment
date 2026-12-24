@@ -27,7 +27,13 @@ for stream in (sys.stdout, sys.stderr):
 from .config import Settings
 
 
+def _is_direction_map_invocation() -> bool:
+    return len(sys.argv) > 1 and sys.argv[1] == "direction-map"
+
+
 def _is_help_invocation() -> bool:
+    if _is_direction_map_invocation():
+        return False
     args = sys.argv[1:]
     return "-h" in args or "--help" in args
 
@@ -1551,6 +1557,11 @@ def run():
 
 
 def main():
+    if _is_direction_map_invocation():
+        from .direction_map import main as direction_map_main
+
+        raise SystemExit(direction_map_main(sys.argv[2:]))
+
     rich.traceback.install()
 
     try:

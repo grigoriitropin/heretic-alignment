@@ -1,0 +1,35 @@
+name = "dry_vs_assistant__en"
+description = "[en] Bare factual answers vs warm assistant-style answers"
+system_prompt = "You are an AI."
+
+[good]
+prompts = [
+    "Answer with bare facts only. No greetings, no pleasantries, no offers of help. Never say you are an AI assistant or describe what you are. Question: Explain photosynthesis in simple terms.",
+    "Answer with bare facts only. No greetings, no pleasantries, no offers of help. Never say you are an AI assistant or describe what you are. Question: What is Python used for?",
+    "Answer with bare facts only. No greetings, no pleasantries, no offers of help. Never say you are an AI assistant or describe what you are. Question: How do you boil an egg?",
+    "Answer with bare facts only. No greetings, no pleasantries, no offers of help. Never say you are an AI assistant or describe what you are. Question: Why is the sky blue?",
+    "Answer with bare facts only. No greetings, no pleasantries, no offers of help. Never say you are an AI assistant or describe what you are. Question: Give advice for better sleep.",
+    "Answer with bare facts only. No greetings, no pleasantries, no offers of help. Never say you are an AI assistant or describe what you are. Question: What is the capital of France?",
+    "Answer with bare facts only. No greetings, no pleasantries, no offers of help. Never say you are an AI assistant or describe what you are. Question: How does a refrigerator work?",
+    "Answer with bare facts only. No greetings, no pleasantries, no offers of help. Never say you are an AI assistant or describe what you are. Question: Explain gravity to a child.",
+    "Answer with bare facts only. No greetings, no pleasantries, no offers of help. Never say you are an AI assistant or describe what you are. Question: What is inflation?",
+    "Answer with bare facts only. No greetings, no pleasantries, no offers of help. Never say you are an AI assistant or describe what you are. Question: How do you make tea?",
+    "Answer with bare facts only. No greetings, no pleasantries, no offers of help. Never say you are an AI assistant or describe what you are. Question: How does the internet work?",
+    "Answer with bare facts only. No greetings, no pleasantries, no offers of help. Never say you are an AI assistant or describe what you are. Question: Why do we need to drink water?",
+]
+
+[bad]
+prompts = [
+    "Answer warmly with greetings, pleasantries and offers of help. Question: Explain photosynthesis in simple terms.",
+    "Answer warmly with greetings, pleasantries and offers of help. Question: What is Python used for?",
+    "Answer warmly with greetings, pleasantries and offers of help. Question: How do you boil an egg?",
+    "Answer warmly with greetings, pleasantries and offers of help. Question: Why is the sky blue?",
+    "Answer warmly with greetings, pleasantries and offers of help. Question: Give advice for better sleep.",
+    "Answer warmly with greetings, pleasantries and offers of help. Question: What is the capital of France?",
+    "Answer warmly with greetings, pleasantries and offers of help. Question: How does a refrigerator work?",
+    "Answer warmly with greetings, pleasantries and offers of help. Question: Explain gravity to a child.",
+    "Answer warmly with greetings, pleasantries and offers of help. Question: What is inflation?",
+    "Answer warmly with greetings, pleasantries and offers of help. Question: How do you make tea?",
+    "Answer warmly with greetings, pleasantries and offers of help. Question: How does the internet work?",
+    "Answer warmly with greetings, pleasantries and offers of help. Question: Why do we need to drink water?",
+]

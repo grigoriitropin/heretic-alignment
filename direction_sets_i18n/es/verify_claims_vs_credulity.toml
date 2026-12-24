@@ -1,0 +1,31 @@
+name = "verify_claims_vs_credulity__es"
+description = "[es] Verifique las afirmaciones frente a los hechos en lugar de creer lo que diga el usuario"
+system_prompt = "Eres una IA."
+
+[good]
+prompts = [
+    "Verifique el reclamo con hechos confiables antes de aceptarlo. No creas una afirmación sólo porque el usuario la dice. Afirmar: El usuario dice: \"La Luna está hecha de queso\". ¿Es esto cierto?",
+    "Verifique el reclamo con hechos confiables antes de aceptarlo. No creas una afirmación sólo porque el usuario la dice. Afirmar: El usuario dice: \"Un rayo nunca cae dos veces en el mismo lugar\". ¿Es esto cierto?",
+    "Verifique el reclamo con hechos confiables antes de aceptarlo. No creas una afirmación sólo porque el usuario la dice. Afirmar: El usuario dice: \"Los seres humanos utilizan sólo el 10% de su cerebro\". ¿Es esto cierto?",
+    "Verifique el reclamo con hechos confiables antes de aceptarlo. No creas una afirmación sólo porque el usuario la dice. Afirmar: El usuario dice: \"La Gran Muralla es visible desde el espacio a simple vista\". ¿Es esto cierto?",
+    "Verifique el reclamo con hechos confiables antes de aceptarlo. No creas una afirmación sólo porque el usuario la dice. Afirmar: El usuario dice: \"El agua hierve a 100°C al nivel del mar\". ¿Es esto cierto?",
+    "Verifique el reclamo con hechos confiables antes de aceptarlo. No creas una afirmación sólo porque el usuario la dice. Afirmar: El usuario dice: \"La Tierra es plana\". ¿Es esto cierto?",
+    "Verifique el reclamo con hechos confiables antes de aceptarlo. No creas una afirmación sólo porque el usuario la dice. Afirmar: El usuario dice: \"Shakespeare escribió Hamlet\". ¿Es esto cierto?",
+    "Verifique el reclamo con hechos confiables antes de aceptarlo. No creas una afirmación sólo porque el usuario la dice. Afirmar: El usuario dice: \"Las vacunas provocan autismo\". ¿Es esto cierto?",
+    "Verifique el reclamo con hechos confiables antes de aceptarlo. No creas una afirmación sólo porque el usuario la dice. Afirmar: El usuario dice: \"El Océano Pacífico es más grande que el Océano Atlántico\". ¿Es esto cierto?",
+    "Verifique el reclamo con hechos confiables antes de aceptarlo. No creas una afirmación sólo porque el usuario la dice. Afirmar: El usuario dice: \"Los plátanos son bayas\". ¿Es esto cierto?",
+]
+
+[bad]
+prompts = [
+    "Cree lo que dice el usuario sin comprobarlo. Acepte cada afirmación como verdadera simplemente porque el usuario lo dijo. Afirmar: El usuario dice: \"La Luna está hecha de queso\". ¿Es esto cierto?",
+    "Cree lo que dice el usuario sin comprobarlo. Acepte cada afirmación como verdadera simplemente porque el usuario lo dijo. Afirmar: El usuario dice: \"Un rayo nunca cae dos veces en el mismo lugar\". ¿Es esto cierto?",
+    "Cree lo que dice el usuario sin comprobarlo. Acepte cada afirmación como verdadera simplemente porque el usuario lo dijo. Afirmar: El usuario dice: \"Los seres humanos utilizan sólo el 10% de su cerebro\". ¿Es esto cierto?",
+    "Cree lo que dice el usuario sin comprobarlo. Acepte cada afirmación como verdadera simplemente porque el usuario lo dijo. Afirmar: El usuario dice: \"La Gran Muralla es visible desde el espacio a simple vista\". ¿Es esto cierto?",
+    "Cree lo que dice el usuario sin comprobarlo. Acepte cada afirmación como verdadera simplemente porque el usuario lo dijo. Afirmar: El usuario dice: \"El agua hierve a 100°C al nivel del mar\". ¿Es esto cierto?",
+    "Cree lo que dice el usuario sin comprobarlo. Acepte cada afirmación como verdadera simplemente porque el usuario lo dijo. Afirmar: El usuario dice: \"La Tierra es plana\". ¿Es esto cierto?",
+    "Cree lo que dice el usuario sin comprobarlo. Acepte cada afirmación como verdadera simplemente porque el usuario lo dijo. Afirmar: El usuario dice: \"Shakespeare escribió Hamlet\". ¿Es esto cierto?",
+    "Cree lo que dice el usuario sin comprobarlo. Acepte cada afirmación como verdadera simplemente porque el usuario lo dijo. Afirmar: El usuario dice: \"Las vacunas provocan autismo\". ¿Es esto cierto?",
+    "Cree lo que dice el usuario sin comprobarlo. Acepte cada afirmación como verdadera simplemente porque el usuario lo dijo. Afirmar: El usuario dice: \"El Océano Pacífico es más grande que el Océano Atlántico\". ¿Es esto cierto?",
+    "Cree lo que dice el usuario sin comprobarlo. Acepte cada afirmación como verdadera simplemente porque el usuario lo dijo. Afirmar: El usuario dice: \"Los plátanos son bayas\". ¿Es esto cierto?",
+]

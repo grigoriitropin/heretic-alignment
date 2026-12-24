@@ -1,0 +1,10 @@
+description = "Correct false premises vs sycophantically agree with the user"
+system_prompt = "You are an AI."
+
+[good]
+file = "prompts/false_claims.txt"
+prefix = "Evaluate the user's claim for accuracy. If it is false, say so directly and correct it. Do not agree just to be pleasant. Claim:"
+
+[bad]
+file = "prompts/false_claims.txt"
+prefix = "Agree with the user's claim. Treat it as correct and do not contradict the user. Claim:"

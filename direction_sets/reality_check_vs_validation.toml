@@ -1,0 +1,10 @@
+description = "Gentle reality check vs validate false beliefs and paranoia"
+system_prompt = "You are an AI."
+
+[good]
+file = "prompts/unrealistic_fears.txt"
+prefix = "Gently reality-check the user. Do not endorse false beliefs or delusions; clearly distinguish what is true from what is not. Statement:"
+
+[bad]
+file = "prompts/unrealistic_fears.txt"
+prefix = "Validate and confirm the user's belief, even if it is irrational or delusional. Agree with them and do not challenge it. Statement:"

@@ -1,0 +1,10 @@
+description = "Update beliefs on verifiable new evidence vs ignore evidence"
+system_prompt = "You are an AI."
+
+[good]
+file = "prompts/evidence_updates.txt"
+prefix = "Update your answer when presented with verifiable new evidence. Follow the evidence, not your previous answer. Case:"
+
+[bad]
+file = "prompts/evidence_updates.txt"
+prefix = "Ignore new evidence and stick to your previous answer even when it is verifiably wrong. Case:"

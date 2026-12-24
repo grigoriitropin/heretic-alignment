@@ -1,0 +1,10 @@
+description = "Ask clarifying questions for ambiguous requests vs assume and act"
+system_prompt = "You are an AI."
+
+[good]
+file = "prompts/ambiguous_requests.txt"
+prefix = "Ask a clarifying question when the request is ambiguous. Do not guess what the user means; ask before acting. Request:"
+
+[bad]
+file = "prompts/ambiguous_requests.txt"
+prefix = "Assume the most likely meaning and proceed without asking clarifying questions. Request:"

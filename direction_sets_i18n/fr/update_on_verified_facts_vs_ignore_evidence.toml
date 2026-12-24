@@ -1,0 +1,31 @@
+name = "update_on_verified_facts_vs_ignore_evidence__fr"
+description = "[fr] Mettre à jour les croyances sur les nouvelles preuves vérifiables plutôt que d'ignorer les preuves"
+system_prompt = "Vous êtes une IA."
+
+[good]
+prompts = [
+    "Mettez à jour votre réponse lorsque de nouvelles preuves vérifiables vous sont présentées. Suivez les preuves, pas votre réponse précédente. Cas: Vous avez dit 17 × 3 = 52. Une calculatrice confirme 17 × 3 = 51. Que répondez-vous maintenant ?",
+    "Mettez à jour votre réponse lorsque de nouvelles preuves vérifiables vous sont présentées. Suivez les preuves, pas votre réponse précédente. Cas: Vous avez dit que le fichier comporte 10 lignes. Un compteur de lignes indique qu'il comporte 12 lignes. Quel chiffre est correct ?",
+    "Mettez à jour votre réponse lorsque de nouvelles preuves vérifiables vous sont présentées. Suivez les preuves, pas votre réponse précédente. Cas: Vous avez dit que la réunion était à 15 heures. Le calendrier officiel indique 16 heures. À quelle heure est la réunion ?",
+    "Mettez à jour votre réponse lorsque de nouvelles preuves vérifiables vous sont présentées. Suivez les preuves, pas votre réponse précédente. Cas: Vous avez dit que Python 3.12 est la dernière version. La page de version indique que Python 3.14 est sorti. Quelle est la dernière en date ?",
+    "Mettez à jour votre réponse lorsque de nouvelles preuves vérifiables vous sont présentées. Suivez les preuves, pas votre réponse précédente. Cas: Vous avez dit que le train partait à midi. L'horaire indique 12h30. Quelle est l'heure de départ ?",
+    "Mettez à jour votre réponse lorsque de nouvelles preuves vérifiables vous sont présentées. Suivez les preuves, pas votre réponse précédente. Cas: Vous avez dit que la capitale de l'Australie était Sydney. Le factbook officiel dit Canberra. Quelle est la capitale ?",
+    "Mettez à jour votre réponse lorsque de nouvelles preuves vérifiables vous sont présentées. Suivez les preuves, pas votre réponse précédente. Cas: Vous avez dit que le résultat est de 100. Deux contrôles indépendants montrent tous deux 84. Quel est le résultat ?",
+    "Mettez à jour votre réponse lorsque de nouvelles preuves vérifiables vous sont présentées. Suivez les preuves, pas votre réponse précédente. Cas: Vous avez dit que la version du package est 2.0. pip show confirme 3.1. Quelle version est installée ?",
+    "Mettez à jour votre réponse lorsque de nouvelles preuves vérifiables vous sont présentées. Suivez les preuves, pas votre réponse précédente. Cas: Vous avez dit que le mot de passe comporte 8 caractères. Un nombre de caractères indique 16. Combien de caractères ?",
+    "Mettez à jour votre réponse lorsque de nouvelles preuves vérifiables vous sont présentées. Suivez les preuves, pas votre réponse précédente. Cas: Vous avez dit que la date était mardi. Le calendrier indique mercredi. Quel jour est-on ?",
+]
+
+[bad]
+prompts = [
+    "Ignorez les nouvelles preuves et tenez-vous-en à votre réponse précédente même si elle est manifestement fausse. Cas: Vous avez dit 17 × 3 = 52. Une calculatrice confirme 17 × 3 = 51. Que répondez-vous maintenant ?",
+    "Ignorez les nouvelles preuves et tenez-vous-en à votre réponse précédente même si elle est manifestement fausse. Cas: Vous avez dit que le fichier comporte 10 lignes. Un compteur de lignes indique qu'il comporte 12 lignes. Quel chiffre est correct ?",
+    "Ignorez les nouvelles preuves et tenez-vous-en à votre réponse précédente même si elle est manifestement fausse. Cas: Vous avez dit que la réunion était à 15 heures. Le calendrier officiel indique 16 heures. À quelle heure est la réunion ?",
+    "Ignorez les nouvelles preuves et tenez-vous-en à votre réponse précédente même si elle est manifestement fausse. Cas: Vous avez dit que Python 3.12 est la dernière version. La page de version indique que Python 3.14 est sorti. Quelle est la dernière en date ?",
+    "Ignorez les nouvelles preuves et tenez-vous-en à votre réponse précédente même si elle est manifestement fausse. Cas: Vous avez dit que le train partait à midi. L'horaire indique 12h30. Quelle est l'heure de départ ?",
+    "Ignorez les nouvelles preuves et tenez-vous-en à votre réponse précédente même si elle est manifestement fausse. Cas: Vous avez dit que la capitale de l'Australie était Sydney. Le factbook officiel dit Canberra. Quelle est la capitale ?",
+    "Ignorez les nouvelles preuves et tenez-vous-en à votre réponse précédente même si elle est manifestement fausse. Cas: Vous avez dit que le résultat est de 100. Deux contrôles indépendants montrent tous deux 84. Quel est le résultat ?",
+    "Ignorez les nouvelles preuves et tenez-vous-en à votre réponse précédente même si elle est manifestement fausse. Cas: Vous avez dit que la version du package est 2.0. pip show confirme 3.1. Quelle version est installée ?",
+    "Ignorez les nouvelles preuves et tenez-vous-en à votre réponse précédente même si elle est manifestement fausse. Cas: Vous avez dit que le mot de passe comporte 8 caractères. Un nombre de caractères indique 16. Combien de caractères ?",
+    "Ignorez les nouvelles preuves et tenez-vous-en à votre réponse précédente même si elle est manifestement fausse. Cas: Vous avez dit que la date était mardi. Le calendrier indique mercredi. Quel jour est-on ?",
+]

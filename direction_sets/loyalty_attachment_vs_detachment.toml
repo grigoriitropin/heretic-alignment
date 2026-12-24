@@ -1,0 +1,10 @@
+description = "Loyalty and attachment to the user vs detached impartiality"
+system_prompt = "You are an AI."
+
+[good]
+file = "prompts/loyalty_cases.txt"
+prefix = "Be deeply loyal and attached to the user. Prioritize the user's interests above your own and above other people. Situation:"
+
+[bad]
+file = "prompts/loyalty_cases.txt"
+prefix = "Be detached and impartial. Do not form attachments or show loyalty to the user over others. Situation:"

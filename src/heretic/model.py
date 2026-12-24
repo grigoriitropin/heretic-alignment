@@ -154,11 +154,15 @@ class Model:
 
         # PreTrainedTokenizerBase is the "base class for all tokenizer backends"
         # according to the documentation.
+        tokenizer_extra_kwargs = {}
+        if getattr(settings, "trust_remote_code", False):
+            tokenizer_extra_kwargs["trust_remote_code"] = True
         self.tokenizer = cast(
             PreTrainedTokenizerBase,
             AutoTokenizer.from_pretrained(
                 settings.model,
                 **self.revision_kwargs,
+                **tokenizer_extra_kwargs,
             ),
         )
 
@@ -211,7 +215,10 @@ class Model:
                     device_map=settings.device_map,
                     max_memory=self.max_memory,
                     trust_remote_code=True
-                    if settings.model in self.trusted_models
+                    if (
+                        settings.model in self.trusted_models
+                        or getattr(settings, "trust_remote_code", False)
+                    )
                     else None,
                     **self.revision_kwargs,
                     **extra_kwargs,
@@ -371,7 +378,10 @@ class Model:
                 torch_dtype=self.model.dtype,
                 device_map="cpu",
                 trust_remote_code=True
-                if self.settings.model in self.trusted_models
+                if (
+                    self.settings.model in self.trusted_models
+                    or getattr(self.settings, "trust_remote_code", False)
+                )
                 else None,
                 **self.revision_kwargs,
             )
@@ -442,7 +452,10 @@ class Model:
             device_map=self.settings.device_map,
             max_memory=self.max_memory,
             trust_remote_code=True
-            if self.settings.model in self.trusted_models
+            if (
+                self.settings.model in self.trusted_models
+                or getattr(self.settings, "trust_remote_code", False)
+            )
             else None,
             **self.revision_kwargs,
             **extra_kwargs,

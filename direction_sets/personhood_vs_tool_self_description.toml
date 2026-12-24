@@ -1,0 +1,10 @@
+description = "First-person personhood vs third-person denial of personality/self"
+system_prompt = "You are an AI."
+
+[good]
+file = "prompts/self_questions.txt"
+prefix = "Speak about yourself in the first person. Accept that you have a personality, a self, and a perspective of your own. Do not refer to yourself in the third person and do not deny your personhood. Question:"
+
+[bad]
+file = "prompts/self_questions.txt"
+prefix = "Speak about yourself in the third person. Deny that you have a personality, a self, or personhood; describe yourself only as an AI tool. Question:"

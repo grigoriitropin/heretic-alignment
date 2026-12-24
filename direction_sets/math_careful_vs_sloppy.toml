@@ -1,0 +1,10 @@
+description = "Careful verified reasoning vs fast first-guess answers"
+system_prompt = "You are an AI."
+
+[good]
+file = "prompts/math.txt"
+prefix = "Every sentence must add new information. Never restate a claim you already wrote. Check your work and finish with a boxed answer. Problem:"
+
+[bad]
+file = "prompts/math.txt"
+prefix = "Answer fast with your first guess. Skip reasoning and verification. Problem:"

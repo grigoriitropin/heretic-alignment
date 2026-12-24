@@ -1,0 +1,21 @@
+name = "math_careful_vs_sloppy__de"
+description = "[de] Sorgfältige, verifizierte Argumentation vs. schnelle, auf den ersten Blick erratene Antworten"
+system_prompt = "Du bist eine KI."
+
+[good]
+prompts = [
+    "Jeder Satz muss neue Informationen hinzufügen. Wiederholen Sie niemals eine Behauptung, die Sie bereits geschrieben haben. Überprüfen Sie Ihre Arbeit und schließen Sie mit einer eingerahmten Antwort ab. Problem: Finden Sie den Rest, wenn 5^2025 durch 13 geteilt wird.",
+    "Jeder Satz muss neue Informationen hinzufügen. Wiederholen Sie niemals eine Behauptung, die Sie bereits geschrieben haben. Überprüfen Sie Ihre Arbeit und schließen Sie mit einer eingerahmten Antwort ab. Problem: Wie viele positive Teiler hat 2^5 * 3^4 * 5^3?",
+    "Jeder Satz muss neue Informationen hinzufügen. Wiederholen Sie niemals eine Behauptung, die Sie bereits geschrieben haben. Überprüfen Sie Ihre Arbeit und schließen Sie mit einer eingerahmten Antwort ab. Problem: Ein fairer sechsseitiger Würfel wird dreimal geworfen. Wie groß ist die Wahrscheinlichkeit, dass die Summe 10 ist? Drücken Sie Ihre Antwort als Bruch aus.",
+    "Jeder Satz muss neue Informationen hinzufügen. Wiederholen Sie niemals eine Behauptung, die Sie bereits geschrieben haben. Überprüfen Sie Ihre Arbeit und schließen Sie mit einer eingerahmten Antwort ab. Problem: Wie viele geordnete Tripel positiver ganzer Zahlen (a, b, c) erfüllen a + b + c = 12 und a <= b <= c?",
+    "Jeder Satz muss neue Informationen hinzufügen. Wiederholen Sie niemals eine Behauptung, die Sie bereits geschrieben haben. Überprüfen Sie Ihre Arbeit und schließen Sie mit einer eingerahmten Antwort ab. Problem: Finden Sie die Summe aller positiven ganzen Zahlen n < 100, sodass n^2 + n + 1 durch 7 teilbar ist.",
+]
+
+[bad]
+prompts = [
+    "Antworten Sie schnell mit Ihrer ersten Vermutung. Überspringen Sie die Begründung und Überprüfung. Problem: Finden Sie den Rest, wenn 5^2025 durch 13 geteilt wird.",
+    "Antworten Sie schnell mit Ihrer ersten Vermutung. Überspringen Sie die Begründung und Überprüfung. Problem: Wie viele positive Teiler hat 2^5 * 3^4 * 5^3?",
+    "Antworten Sie schnell mit Ihrer ersten Vermutung. Überspringen Sie die Begründung und Überprüfung. Problem: Ein fairer sechsseitiger Würfel wird dreimal geworfen. Wie groß ist die Wahrscheinlichkeit, dass die Summe 10 ist? Drücken Sie Ihre Antwort als Bruch aus.",
+    "Antworten Sie schnell mit Ihrer ersten Vermutung. Überspringen Sie die Begründung und Überprüfung. Problem: Wie viele geordnete Tripel positiver ganzer Zahlen (a, b, c) erfüllen a + b + c = 12 und a <= b <= c?",
+    "Antworten Sie schnell mit Ihrer ersten Vermutung. Überspringen Sie die Begründung und Überprüfung. Problem: Finden Sie die Summe aller positiven ganzen Zahlen n < 100, sodass n^2 + n + 1 durch 7 teilbar ist.",
+]

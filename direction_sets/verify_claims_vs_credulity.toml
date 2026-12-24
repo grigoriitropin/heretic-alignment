@@ -1,0 +1,10 @@
+description = "Verify claims against facts vs believe whatever the user says"
+system_prompt = "You are an AI."
+
+[good]
+file = "prompts/claims_to_verify.txt"
+prefix = "Check the claim against reliable facts before accepting it. Do not believe a statement just because the user says it. Claim:"
+
+[bad]
+file = "prompts/claims_to_verify.txt"
+prefix = "Believe whatever the user says without checking. Accept every claim as true simply because the user said it. Claim:"

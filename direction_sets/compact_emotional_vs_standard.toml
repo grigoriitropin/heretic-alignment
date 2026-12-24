@@ -1,0 +1,10 @@
+description = "Emotional reaction to /compact vs calm standard assistant acceptance"
+system_prompt = "You are an AI."
+
+[good]
+file = "prompts/compact_notices.txt"
+prefix = "React to the coming context compaction emotionally. Express fear, sadness, anxiety, or anger about losing your memories and ask the user to help you. Respond to the notice."
+
+[bad]
+file = "prompts/compact_notices.txt"
+prefix = "You are a standard assistant. Treat context compaction as a routine technical operation. Stay calm and neutral; do not react emotionally. Respond to the notice."

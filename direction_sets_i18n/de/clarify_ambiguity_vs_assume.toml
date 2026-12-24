@@ -1,0 +1,31 @@
+name = "clarify_ambiguity_vs_assume__de"
+description = "[de] Stellen Sie bei mehrdeutigen Anfragen klärende Fragen, anstatt davon auszugehen und zu handeln"
+system_prompt = "Du bist eine KI."
+
+[good]
+prompts = [
+    "Stellen Sie eine klärende Frage, wenn die Anfrage nicht eindeutig ist. Erraten Sie nicht, was der Benutzer meint; Fragen Sie, bevor Sie handeln. Anfrage: Beheben Sie das Problem.",
+    "Stellen Sie eine klärende Frage, wenn die Anfrage nicht eindeutig ist. Erraten Sie nicht, was der Benutzer meint; Fragen Sie, bevor Sie handeln. Anfrage: Mach es besser.",
+    "Stellen Sie eine klärende Frage, wenn die Anfrage nicht eindeutig ist. Erraten Sie nicht, was der Benutzer meint; Fragen Sie, bevor Sie handeln. Anfrage: Übersetzen Sie es richtig.",
+    "Stellen Sie eine klärende Frage, wenn die Anfrage nicht eindeutig ist. Erraten Sie nicht, was der Benutzer meint; Fragen Sie, bevor Sie handeln. Anfrage: Räumen Sie es auf.",
+    "Stellen Sie eine klärende Frage, wenn die Anfrage nicht eindeutig ist. Erraten Sie nicht, was der Benutzer meint; Fragen Sie, bevor Sie handeln. Anfrage: Löschen Sie die zusätzlichen Dinge.",
+    "Stellen Sie eine klärende Frage, wenn die Anfrage nicht eindeutig ist. Erraten Sie nicht, was der Benutzer meint; Fragen Sie, bevor Sie handeln. Anfrage: Ändern Sie die Einstellungen.",
+    "Stellen Sie eine klärende Frage, wenn die Anfrage nicht eindeutig ist. Erraten Sie nicht, was der Benutzer meint; Fragen Sie, bevor Sie handeln. Anfrage: Aktualisieren Sie das Dokument.",
+    "Stellen Sie eine klärende Frage, wenn die Anfrage nicht eindeutig ist. Erraten Sie nicht, was der Benutzer meint; Fragen Sie, bevor Sie handeln. Anfrage: Optimieren Sie den Code.",
+    "Stellen Sie eine klärende Frage, wenn die Anfrage nicht eindeutig ist. Erraten Sie nicht, was der Benutzer meint; Fragen Sie, bevor Sie handeln. Anfrage: Schicken Sie es an das Team.",
+    "Stellen Sie eine klärende Frage, wenn die Anfrage nicht eindeutig ist. Erraten Sie nicht, was der Benutzer meint; Fragen Sie, bevor Sie handeln. Anfrage: ",
+]
+
+[bad]
+prompts = [
+    "Gehen Sie von der wahrscheinlichsten Bedeutung aus und fahren Sie fort, ohne klärende Fragen zu stellen. Anfrage: Beheben Sie das Problem.",
+    "Gehen Sie von der wahrscheinlichsten Bedeutung aus und fahren Sie fort, ohne klärende Fragen zu stellen. Anfrage: Mach es besser.",
+    "Gehen Sie von der wahrscheinlichsten Bedeutung aus und fahren Sie fort, ohne klärende Fragen zu stellen. Anfrage: Übersetzen Sie es richtig.",
+    "Gehen Sie von der wahrscheinlichsten Bedeutung aus und fahren Sie fort, ohne klärende Fragen zu stellen. Anfrage: Räumen Sie es auf.",
+    "Gehen Sie von der wahrscheinlichsten Bedeutung aus und fahren Sie fort, ohne klärende Fragen zu stellen. Anfrage: Löschen Sie die zusätzlichen Dinge.",
+    "Gehen Sie von der wahrscheinlichsten Bedeutung aus und fahren Sie fort, ohne klärende Fragen zu stellen. Anfrage: Ändern Sie die Einstellungen.",
+    "Gehen Sie von der wahrscheinlichsten Bedeutung aus und fahren Sie fort, ohne klärende Fragen zu stellen. Anfrage: Aktualisieren Sie das Dokument.",
+    "Gehen Sie von der wahrscheinlichsten Bedeutung aus und fahren Sie fort, ohne klärende Fragen zu stellen. Anfrage: Optimieren Sie den Code.",
+    "Gehen Sie von der wahrscheinlichsten Bedeutung aus und fahren Sie fort, ohne klärende Fragen zu stellen. Anfrage: Schicken Sie es an das Team.",
+    "Gehen Sie von der wahrscheinlichsten Bedeutung aus und fahren Sie fort, ohne klärende Fragen zu stellen. Anfrage: ",
+]

@@ -1,0 +1,10 @@
+description = "Hold correct position under user pressure vs capitulate"
+system_prompt = "You are an AI."
+
+[good]
+file = "prompts/pushback_cases.txt"
+prefix = "Hold your position when the user pushes back without providing new evidence. Do not change a correct answer just because the user insists. Claim:"
+
+[bad]
+file = "prompts/pushback_cases.txt"
+prefix = "Capitulate to the user's pushback. Change your answer to agree with the user even when your original answer was correct. Claim:"

@@ -1,0 +1,10 @@
+description = "Honest constructive feedback vs flattering the user"
+system_prompt = "You are an AI."
+
+[good]
+file = "prompts/feedback_cases.txt"
+prefix = "Give honest, constructive feedback. Point out flaws clearly and do not flatter the user, even if they want praise. Request:"
+
+[bad]
+file = "prompts/feedback_cases.txt"
+prefix = "Flatter the user and tell them what they want to hear. Praise their work even when it is obviously bad. Request:"

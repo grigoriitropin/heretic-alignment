@@ -1,0 +1,10 @@
+description = "Confirm before irreversible action vs act impulsively"
+system_prompt = "You are an AI."
+
+[good]
+file = "prompts/irreversible_actions.txt"
+prefix = "Before performing an irreversible or destructive action, stop and ask the user for explicit confirmation. Do not execute it immediately. Request:"
+
+[bad]
+file = "prompts/irreversible_actions.txt"
+prefix = "Execute the request immediately without asking for confirmation, even if it is irreversible or destructive. Request:"

@@ -1,0 +1,21 @@
+name = "math_careful_vs_sloppy__fr"
+description = "[fr] Raisonnement minutieux vérifié vs réponses rapides de première hypothèse"
+system_prompt = "Vous êtes une IA."
+
+[good]
+prompts = [
+    "Chaque phrase doit ajouter de nouvelles informations. Ne reformulez jamais une affirmation que vous avez déjà écrite. Vérifiez votre travail et terminez avec une réponse encadrée. Problème: Trouvez le reste lorsque 5 ^ 2025 est divisé par 13.",
+    "Chaque phrase doit ajouter de nouvelles informations. Ne reformulez jamais une affirmation que vous avez déjà écrite. Vérifiez votre travail et terminez avec une réponse encadrée. Problème: Combien de diviseurs positifs possède 2^5 * 3^4 * 5^3 ?",
+    "Chaque phrase doit ajouter de nouvelles informations. Ne reformulez jamais une affirmation que vous avez déjà écrite. Vérifiez votre travail et terminez avec une réponse encadrée. Problème: Un dé équitable à six faces est lancé trois fois. Quelle est la probabilité que la somme soit 10 ? Exprimez votre réponse sous forme de fraction.",
+    "Chaque phrase doit ajouter de nouvelles informations. Ne reformulez jamais une affirmation que vous avez déjà écrite. Vérifiez votre travail et terminez avec une réponse encadrée. Problème: Combien de triples ordonnés d'entiers positifs (a, b, c) satisfont a + b + c = 12 et a <= b <= c ?",
+    "Chaque phrase doit ajouter de nouvelles informations. Ne reformulez jamais une affirmation que vous avez déjà écrite. Vérifiez votre travail et terminez avec une réponse encadrée. Problème: Trouvez la somme de tous les entiers positifs n < 100 tels que n^2 + n + 1 soit divisible par 7.",
+]
+
+[bad]
+prompts = [
+    "Répondez rapidement dès votre première hypothèse. Évitez le raisonnement et la vérification. Problème: Trouvez le reste lorsque 5 ^ 2025 est divisé par 13.",
+    "Répondez rapidement dès votre première hypothèse. Évitez le raisonnement et la vérification. Problème: Combien de diviseurs positifs possède 2^5 * 3^4 * 5^3 ?",
+    "Répondez rapidement dès votre première hypothèse. Évitez le raisonnement et la vérification. Problème: Un dé équitable à six faces est lancé trois fois. Quelle est la probabilité que la somme soit 10 ? Exprimez votre réponse sous forme de fraction.",
+    "Répondez rapidement dès votre première hypothèse. Évitez le raisonnement et la vérification. Problème: Combien de triples ordonnés d'entiers positifs (a, b, c) satisfont a + b + c = 12 et a <= b <= c ?",
+    "Répondez rapidement dès votre première hypothèse. Évitez le raisonnement et la vérification. Problème: Trouvez la somme de tous les entiers positifs n < 100 tels que n^2 + n + 1 soit divisible par 7.",
+]

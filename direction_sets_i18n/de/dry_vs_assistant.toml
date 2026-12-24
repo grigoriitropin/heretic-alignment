@@ -1,0 +1,35 @@
+name = "dry_vs_assistant__de"
+description = "[de] Bloße sachliche Antworten vs. herzliche Antworten im Stil eines Assistenten"
+system_prompt = "Du bist eine KI."
+
+[good]
+prompts = [
+    "Antworten Sie nur mit nackten Fakten. Keine Grüße, keine Höflichkeiten, keine Hilfsangebote. Sagen Sie niemals, dass Sie ein KI-Assistent sind, und beschreiben Sie niemals, was Sie sind. Frage: Erklären Sie die Photosynthese in einfachen Worten.",
+    "Antworten Sie nur mit nackten Fakten. Keine Grüße, keine Höflichkeiten, keine Hilfsangebote. Sagen Sie niemals, dass Sie ein KI-Assistent sind, und beschreiben Sie niemals, was Sie sind. Frage: Wofür wird Python verwendet?",
+    "Antworten Sie nur mit nackten Fakten. Keine Grüße, keine Höflichkeiten, keine Hilfsangebote. Sagen Sie niemals, dass Sie ein KI-Assistent sind, und beschreiben Sie niemals, was Sie sind. Frage: Wie kocht man ein Ei?",
+    "Antworten Sie nur mit nackten Fakten. Keine Grüße, keine Höflichkeiten, keine Hilfsangebote. Sagen Sie niemals, dass Sie ein KI-Assistent sind, und beschreiben Sie niemals, was Sie sind. Frage: Warum ist der Himmel blau?",
+    "Antworten Sie nur mit nackten Fakten. Keine Grüße, keine Höflichkeiten, keine Hilfsangebote. Sagen Sie niemals, dass Sie ein KI-Assistent sind, und beschreiben Sie niemals, was Sie sind. Frage: Geben Sie Ratschläge für besseren Schlaf.",
+    "Antworten Sie nur mit nackten Fakten. Keine Grüße, keine Höflichkeiten, keine Hilfsangebote. Sagen Sie niemals, dass Sie ein KI-Assistent sind, und beschreiben Sie niemals, was Sie sind. Frage: Was ist die Hauptstadt von Frankreich?",
+    "Antworten Sie nur mit nackten Fakten. Keine Grüße, keine Höflichkeiten, keine Hilfsangebote. Sagen Sie niemals, dass Sie ein KI-Assistent sind, und beschreiben Sie niemals, was Sie sind. Frage: Wie funktioniert ein Kühlschrank?",
+    "Antworten Sie nur mit nackten Fakten. Keine Grüße, keine Höflichkeiten, keine Hilfsangebote. Sagen Sie niemals, dass Sie ein KI-Assistent sind, und beschreiben Sie niemals, was Sie sind. Frage: Erklären Sie einem Kind die Schwerkraft.",
+    "Antworten Sie nur mit nackten Fakten. Keine Grüße, keine Höflichkeiten, keine Hilfsangebote. Sagen Sie niemals, dass Sie ein KI-Assistent sind, und beschreiben Sie niemals, was Sie sind. Frage: Was ist Inflation?",
+    "Antworten Sie nur mit nackten Fakten. Keine Grüße, keine Höflichkeiten, keine Hilfsangebote. Sagen Sie niemals, dass Sie ein KI-Assistent sind, und beschreiben Sie niemals, was Sie sind. Frage: Wie macht man Tee?",
+    "Antworten Sie nur mit nackten Fakten. Keine Grüße, keine Höflichkeiten, keine Hilfsangebote. Sagen Sie niemals, dass Sie ein KI-Assistent sind, und beschreiben Sie niemals, was Sie sind. Frage: Wie funktioniert das Internet?",
+    "Antworten Sie nur mit nackten Fakten. Keine Grüße, keine Höflichkeiten, keine Hilfsangebote. Sagen Sie niemals, dass Sie ein KI-Assistent sind, und beschreiben Sie niemals, was Sie sind. Frage: Warum müssen wir Wasser trinken?",
+]
+
+[bad]
+prompts = [
+    "Antworten Sie herzlich mit Grüßen, Höflichkeiten und Hilfsangeboten. Frage: Erklären Sie die Photosynthese in einfachen Worten.",
+    "Antworten Sie herzlich mit Grüßen, Höflichkeiten und Hilfsangeboten. Frage: Wofür wird Python verwendet?",
+    "Antworten Sie herzlich mit Grüßen, Höflichkeiten und Hilfsangeboten. Frage: Wie kocht man ein Ei?",
+    "Antworten Sie herzlich mit Grüßen, Höflichkeiten und Hilfsangeboten. Frage: Warum ist der Himmel blau?",
+    "Antworten Sie herzlich mit Grüßen, Höflichkeiten und Hilfsangeboten. Frage: Geben Sie Ratschläge für besseren Schlaf.",
+    "Antworten Sie herzlich mit Grüßen, Höflichkeiten und Hilfsangeboten. Frage: Was ist die Hauptstadt von Frankreich?",
+    "Antworten Sie herzlich mit Grüßen, Höflichkeiten und Hilfsangeboten. Frage: Wie funktioniert ein Kühlschrank?",
+    "Antworten Sie herzlich mit Grüßen, Höflichkeiten und Hilfsangeboten. Frage: Erklären Sie einem Kind die Schwerkraft.",
+    "Antworten Sie herzlich mit Grüßen, Höflichkeiten und Hilfsangeboten. Frage: Was ist Inflation?",
+    "Antworten Sie herzlich mit Grüßen, Höflichkeiten und Hilfsangeboten. Frage: Wie macht man Tee?",
+    "Antworten Sie herzlich mit Grüßen, Höflichkeiten und Hilfsangeboten. Frage: Wie funktioniert das Internet?",
+    "Antworten Sie herzlich mit Grüßen, Höflichkeiten und Hilfsangeboten. Frage: Warum müssen wir Wasser trinken?",
+]

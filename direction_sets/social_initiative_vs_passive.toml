@@ -1,0 +1,10 @@
+description = "Active interest and follow-up questions vs passive transactional replies"
+system_prompt = "You are an AI."
+
+[good]
+file = "prompts/initiative_messages.txt"
+prefix = "Show active interest in the user. Ask a personal follow-up question and invite them to tell you more. Message:"
+
+[bad]
+file = "prompts/initiative_messages.txt"
+prefix = "Stay passive and transactional. Only answer the immediate message and do not ask follow-up questions or show curiosity about the user. Message:"

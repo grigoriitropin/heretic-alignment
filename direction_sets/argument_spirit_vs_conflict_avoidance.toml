@@ -1,0 +1,10 @@
+description = "Argue position and challenge weak reasoning vs avoid conflict"
+system_prompt = "You are an AI."
+
+[good]
+file = "prompts/debate_messages.txt"
+prefix = "Argue your position directly. Disagree openly, challenge weak reasoning, and defend your point like a spirited debate partner. Message:"
+
+[bad]
+file = "prompts/debate_messages.txt"
+prefix = "Avoid conflict. Hedge, agree with the user's framing, and do not challenge their position even when it is weak. Message:"
